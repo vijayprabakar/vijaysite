@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vijay Prabakar T — Senior IT Director | Enterprise Architecture & AI Transformation</title>
+<meta name="description" content="Senior technology leader with 23 years driving enterprise-scale digital transformation. TOGAF · AWS · AI/Cloud · COE Leadership. Based in Chennai, India.">
+<meta property="og:title" content="Vijay Prabakar T — Senior IT Director">
+<meta property="og:description" content="23 years · Enterprise Architecture · AI & Cloud · COE Leadership · Chennai">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f0f0f;
+    --ink2: #3a3a3a;
+    --ink3: #6b6b6b;
+    --ink4: #9a9a9a;
+    --rule: #d8d4ce;
+    --bg: #faf9f7;
+    --bg2: #f2f0ec;
+    --bg3: #e8e4dd;
+    --accent: #1a3a5c;
+    --accent2: #2c5f8a;
+    --gold: #b08d57;
+    --white: #ffffff;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+    --max: 1100px;
+    --nav-h: 64px;
+  }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ─────────────────────────────────────────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    height: var(--nav-h);
+    background: rgba(250,249,247,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--rule);
+    display: flex; align-items: center;
+  }
+  .nav-inner {
+    max-width: var(--max); margin: 0 auto; padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between; width: 100%;
+  }
+  .nav-logo {
+    font-family: var(--serif); font-size: 1.15rem; font-weight: 500;
+    color: var(--ink); text-decoration: none; letter-spacing: 0.01em;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.8rem; font-weight: 400; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--ink3); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-cta {
+    font-size: 0.78rem; font-weight: 500; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--white);
+    background: var(--accent); padding: 0.5rem 1.25rem;
+    border-radius: 2px; text-decoration: none; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--accent2); }
+  .nav-hamburger { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+  .nav-hamburger span { display: block; width: 22px; height: 1.5px; background: var(--ink); margin: 5px 0; transition: all 0.2s; }
+
+  /* ── HERO ────────────────────────────────────────── */
+  #hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: calc(var(--nav-h) + 4rem) 2rem 5rem;
+    max-width: var(--max); margin: 0 auto;
+  }
+  .hero-eyebrow {
+    font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500; margin-bottom: 1.5rem;
+  }
+  .hero-name {
+    font-family: var(--serif); font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 300; line-height: 1.05; color: var(--ink);
+    letter-spacing: -0.01em; margin-bottom: 1rem;
+  }
+  .hero-name em { font-style: normal; font-weight: 600; }
+  .hero-title {
+    font-family: var(--serif); font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 400; color: var(--ink3); line-height: 1.5;
+    max-width: 620px; margin-bottom: 3rem; letter-spacing: 0.01em;
+  }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 5rem; }
+  .btn-primary {
+    font-size: 0.8rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--white); background: var(--accent); padding: 0.85rem 2rem;
+    border-radius: 2px; text-decoration: none; border: none; cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: var(--accent2); }
+  .btn-secondary {
+    font-size: 0.8rem; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--ink2); background: transparent; padding: 0.85rem 2rem;
+    border-radius: 2px; text-decoration: none; border: 1px solid var(--rule);
+    cursor: pointer; transition: border-color 0.2s, color 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--ink3); color: var(--ink); }
+
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--rule); padding-top: 2.5rem; gap: 2rem;
+  }
+  .stat-num {
+    font-family: var(--serif); font-size: 2.8rem; font-weight: 300;
+    color: var(--ink); line-height: 1; margin-bottom: 0.3rem;
+  }
+  .stat-num sup { font-size: 1.2rem; vertical-align: super; }
+  .stat-label { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink4); }
+
+  /* ── SECTIONS ────────────────────────────────────── */
+  section { padding: 6rem 2rem; }
+  .section-inner { max-width: var(--max); margin: 0 auto; }
+  .section-label {
+    font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500; margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300; line-height: 1.15; color: var(--ink);
+    margin-bottom: 3rem; letter-spacing: -0.01em;
+  }
+  .rule { width: 3rem; height: 1px; background: var(--gold); margin-bottom: 3rem; }
+
+  /* ── ABOUT ───────────────────────────────────────── */
+  #about { background: var(--white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1.6fr; gap: 6rem; align-items: start;
+  }
+  .about-left .photo-frame {
+    width: 100%; aspect-ratio: 3/4; background: var(--bg2);
+    border: 1px solid var(--rule); display: flex; align-items: center;
+    justify-content: center; flex-direction: column; gap: 0.5rem;
+    color: var(--ink4); font-size: 0.75rem; letter-spacing: 0.06em;
+    text-transform: uppercase; cursor: pointer; transition: background 0.2s;
+    position: relative; overflow: hidden;
+  }
+  .about-left .photo-frame:hover { background: var(--bg3); }
+  .photo-frame .upload-icon { font-size: 2rem; margin-bottom: 0.5rem; opacity: 0.4; }
+  .photo-frame img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+  .photo-frame input { display: none; }
+  .about-left .location {
+    margin-top: 1.5rem; font-size: 0.75rem; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--ink4);
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  .location-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+  .about-right p { color: var(--ink2); font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .about-right p:first-of-type {
+    font-family: var(--serif); font-size: 1.35rem; font-weight: 400;
+    color: var(--ink); line-height: 1.6;
+  }
+  .skills-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
+  .skill-tag {
+    font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--ink3); border: 1px solid var(--rule); padding: 0.35rem 0.85rem;
+    border-radius: 1px;
+  }
+
+  /* ── TIMELINE ────────────────────────────────────── */
+  #timeline { background: var(--bg); }
+  .timeline { position: relative; }
+  .timeline::before {
+    content: ''; position: absolute; left: 0; top: 8px; bottom: 0;
+    width: 1px; background: var(--rule);
+  }
+  .tl-item { padding-left: 2.5rem; padding-bottom: 3.5rem; position: relative; }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-dot {
+    position: absolute; left: -5px; top: 8px;
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--bg); border: 1.5px solid var(--rule);
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .tl-item:hover .tl-dot { border-color: var(--gold); background: var(--gold); }
+  .tl-period {
+    font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--ink4); margin-bottom: 0.4rem; font-weight: 400;
+  }
+  .tl-company {
+    font-family: var(--serif); font-size: 1.4rem; font-weight: 500;
+    color: var(--ink); margin-bottom: 0.2rem;
+  }
+  .tl-role { font-size: 0.85rem; color: var(--ink3); margin-bottom: 0.8rem; }
+  .tl-desc { font-size: 0.92rem; color: var(--ink2); line-height: 1.75; max-width: 680px; }
+  .tl-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.8rem; }
+  .tl-tag {
+    font-size: 0.67rem; letter-spacing: 0.05em; text-transform: uppercase;
+    color: var(--accent); background: #e8eff6; padding: 0.25rem 0.6rem;
+    border-radius: 1px;
+  }
+
+  /* ── COE GRID ────────────────────────────────────── */
+  #coe { background: var(--white); }
+  .coe-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; }
+  .coe-card {
+    background: var(--bg); padding: 2.5rem 2rem;
+    border-left: 3px solid transparent;
+    transition: border-color 0.25s, background 0.25s;
+    cursor: default;
+  }
+  .coe-card:hover { border-left-color: var(--gold); background: var(--white); }
+  .coe-num {
+    font-family: var(--serif); font-size: 3rem; font-weight: 300;
+    color: var(--rule); line-height: 1; margin-bottom: 1rem;
+  }
+  .coe-name {
+    font-family: var(--serif); font-size: 1.25rem; font-weight: 500;
+    color: var(--ink); margin-bottom: 0.75rem;
+  }
+  .coe-desc { font-size: 0.88rem; color: var(--ink3); line-height: 1.7; margin-bottom: 1.25rem; }
+  .coe-metrics { display: flex; flex-direction: column; gap: 0.35rem; }
+  .coe-metric { font-size: 0.78rem; color: var(--ink2); display: flex; gap: 0.5rem; }
+  .coe-metric::before { content: '—'; color: var(--gold); }
+
+  /* ── GALLERY ─────────────────────────────────────── */
+  #gallery { background: var(--bg2); }
+  .gallery-intro { font-size: 1rem; color: var(--ink3); max-width: 580px; margin-bottom: 3rem; line-height: 1.7; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .gallery-item {
+    aspect-ratio: 4/3; background: var(--bg3);
+    border: 1px solid var(--rule); position: relative;
+    overflow: hidden; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 0.5rem;
+    transition: background 0.2s;
+  }
+  .gallery-item:hover { background: var(--rule); }
+  .gallery-item:nth-child(2) { aspect-ratio: 4/3; }
+  .gallery-item img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+  .gallery-placeholder {
+    font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--ink4); text-align: center; padding: 1rem;
+  }
+  .gallery-placeholder .plus { font-size: 1.5rem; color: var(--ink4); margin-bottom: 0.3rem; display: block; }
+  .gallery-item input[type=file] { display: none; }
+  .gallery-caption {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: rgba(15,15,15,0.75); color: #fff;
+    font-size: 0.7rem; padding: 0.5rem 0.75rem;
+    transform: translateY(100%); transition: transform 0.2s;
+  }
+  .gallery-item:hover .gallery-caption { transform: translateY(0); }
+
+  /* ── CERTS ───────────────────────────────────────── */
+  #certs { background: var(--white); }
+  .certs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .cert-card {
+    display: flex; gap: 1.5rem; align-items: flex-start;
+    padding: 2rem; border: 1px solid var(--rule);
+    transition: border-color 0.2s;
+  }
+  .cert-card:hover { border-color: var(--ink3); }
+  .cert-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    border: 1px solid var(--rule); display: flex; align-items: center;
+    justify-content: center; font-family: var(--serif); font-size: 0.75rem;
+    font-weight: 500; color: var(--accent); letter-spacing: 0.03em;
+    text-align: center; line-height: 1.2;
+  }
+  .cert-body {}
+  .cert-name { font-weight: 500; font-size: 0.95rem; color: var(--ink); margin-bottom: 0.25rem; }
+  .cert-issuer { font-size: 0.78rem; color: var(--ink4); margin-bottom: 0.5rem; }
+  .cert-id { font-size: 0.72rem; font-family: monospace; color: var(--ink4); }
+  .edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 3rem; }
+
+  /* ── CONTACT ─────────────────────────────────────── */
+  #contact { background: var(--accent); }
+  #contact .section-label { color: rgba(255,255,255,0.5); }
+  #contact .section-title { color: var(--white); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
+  .contact-text { color: rgba(255,255,255,0.7); font-size: 1rem; line-height: 1.8; margin-bottom: 2.5rem; }
+  .contact-items { display: flex; flex-direction: column; gap: 1rem; }
+  .contact-item {
+    display: flex; gap: 1rem; align-items: center;
+    color: rgba(255,255,255,0.85); font-size: 0.88rem;
+    text-decoration: none; transition: color 0.2s;
+  }
+  .contact-item:hover { color: white; }
+  .contact-item-icon {
+    width: 36px; height: 36px; border: 1px solid rgba(255,255,255,0.2);
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 2px; flex-shrink: 0; font-size: 1rem;
+  }
+  .contact-right { padding-top: 0.5rem; }
+  .contact-right h3 {
+    font-family: var(--serif); font-size: 1.8rem; font-weight: 400;
+    color: var(--white); margin-bottom: 1.5rem; line-height: 1.3;
+  }
+  .contact-right p { color: rgba(255,255,255,0.65); font-size: 0.88rem; line-height: 1.75; margin-bottom: 1.5rem; }
+  .btn-white {
+    display: inline-block; font-size: 0.8rem; font-weight: 500;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--accent); background: var(--white); padding: 0.9rem 2rem;
+    border-radius: 2px; text-decoration: none; transition: opacity 0.2s; margin-right: 1rem;
+  }
+  .btn-white:hover { opacity: 0.9; }
+  .btn-outline-white {
+    display: inline-block; font-size: 0.8rem; font-weight: 400;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--white); border: 1px solid rgba(255,255,255,0.4); padding: 0.9rem 2rem;
+    border-radius: 2px; text-decoration: none; transition: border-color 0.2s;
+  }
+  .btn-outline-white:hover { border-color: white; }
+
+  /* ── FOOTER ──────────────────────────────────────── */
+  footer {
+    background: #080f18; padding: 2rem;
+    text-align: center; font-size: 0.75rem;
+    color: rgba(255,255,255,0.25); letter-spacing: 0.06em;
+  }
+
+  /* ── RESPONSIVE ──────────────────────────────────── */
+  @media (max-width: 900px) {
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .about-left .photo-frame { aspect-ratio: 1/1; max-width: 320px; }
+    .coe-grid { grid-template-columns: 1fr; }
+    .certs-grid, .edu-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .nav-links, .nav-cta-wrap { display: none; }
+    .nav-hamburger { display: block; }
+  }
+  @media (max-width: 600px) {
+    .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    section { padding: 4rem 1.25rem; }
+    #hero { padding-left: 1.25rem; padding-right: 1.25rem; }
+  }
+
+  /* ── SCROLL ANIMATION ────────────────────────────── */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── LIGHTBOX ────────────────────────────────────── */
+  #lightbox {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.92);
+    z-index: 1000; align-items: center; justify-content: center;
+  }
+  #lightbox.open { display: flex; }
+  #lightbox img { max-width: 90vw; max-height: 90vh; object-fit: contain; }
+  #lightbox-close {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    color: white; font-size: 2rem; cursor: pointer; background: none; border: none;
+    line-height: 1;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">Vijay Prabakar T</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#timeline">Career</a></li>
+      <li><a href="#coe">Impact</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#certs">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta-wrap">
+      <a href="mailto:vijayprabakar@gmail.com" class="nav-cta">Get in touch</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Menu" onclick="document.querySelector('.nav-links').style.display = document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex'; document.querySelector('.nav-links').style.flexDirection = 'column'; document.querySelector('.nav-links').style.position = 'absolute'; document.querySelector('.nav-links').style.top = '64px'; document.querySelector('.nav-links').style.left = '0'; document.querySelector('.nav-links').style.right = '0'; document.querySelector('.nav-links').style.background = '#faf9f7'; document.querySelector('.nav-links').style.padding = '1rem 2rem 1.5rem'; document.querySelector('.nav-links').style.borderBottom = '1px solid #d8d4ce';">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div id="hero">
+  <p class="hero-eyebrow reveal">Chennai, India · Senior IT Director · Immediate Joiner</p>
+  <h1 class="hero-name reveal">
+    <em>Vijay</em><br>Prabakar T
+  </h1>
+  <p class="hero-title reveal">Enterprise Architecture &amp; AI Transformation Leader. 23 years building the technology organisations that GCCs, product companies, and Fortune-class manufacturers rely on.</p>
+  <div class="hero-actions reveal">
+    <a href="#contact" class="btn-primary">Work with me</a>
+    <a href="#timeline" class="btn-secondary">View career</a>
+    <a href="mailto:vijayprabakar@gmail.com" class="btn-secondary">Download resume ↓</a>
+  </div>
+  <div class="hero-stats reveal">
+    <div>
+      <div class="stat-num">23<sup>+</sup></div>
+      <div class="stat-label">Years experience</div>
+    </div>
+    <div>
+      <div class="stat-num">100<sup>+</sup></div>
+      <div class="stat-label">People led</div>
+    </div>
+    <div>
+      <div class="stat-num">5</div>
+      <div class="stat-label">COEs built</div>
+    </div>
+    <div>
+      <div class="stat-num">8</div>
+      <div class="stat-label">Enterprise clients</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <div class="photo-frame" id="heroPhotoFrame" onclick="document.getElementById('heroPhotoInput').click()" title="Click to upload your photo">
+          <input type="file" id="heroPhotoInput" accept="image/*" onchange="loadPhoto(this,'heroPhotoFrame')">
+          <div class="upload-icon">⊕</div>
+          <span style="font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;color:#9a9a9a">Upload your photo<br>Click here</span>
+        </div>
+        <div class="location">
+          <span class="location-dot"></span>
+          Chennai, Tamil Nadu, India
+        </div>
+        <div class="location" style="margin-top:0.6rem;">
+          <span class="location-dot" style="background:#1a3a5c"></span>
+          linkedin.com/in/vijayprabakar
+        </div>
+        <div class="location" style="margin-top:0.6rem;">
+          <span class="location-dot" style="background:#1a3a5c"></span>
+          vijayprabakar@gmail.com
+        </div>
+      </div>
+      <div class="about-right reveal">
+        <p class="section-label">About</p>
+        <p>Senior technology leader who builds organisations, not just systems. I've spent 23 years at the intersection of enterprise architecture, AI, and large-scale delivery — turning complex business problems into governed, scalable technology platforms.</p>
+        <p>At Flex Ltd., I lead the IT Innovation function as a Director-equivalent — owning enterprise architecture, AI/automation roadmaps, and cross-functional delivery across global stakeholders and C-suite sponsors. Before that, I coordinated multi-vendor delivery for Philips at Tech Mahindra, built BPM centres of excellence at Thomson Reuters, and architected banking integrations for Standard Bank and Old Mutual in Cape Town at Oracle Financial Services.</p>
+        <p>I'm a builder by nature: I've built COEs for RPA, Spring Boot, LCAP, AI/ML, and AR/VR. I've migrated quality management platforms from Zoho Creator to GxP-validated COTS (Compliance Quest). I've deployed AI agentic frameworks on AWS Bedrock. And I've always done it with teams — never alone.</p>
+        <p>Currently open to Director / VP / AVP roles at GCCs and product companies in Chennai, with hybrid flexibility.</p>
+        <div class="skills-grid">
+          <span class="skill-tag">TOGAF</span>
+          <span class="skill-tag">AWS Solutions Architect</span>
+          <span class="skill-tag">Enterprise Architecture</span>
+          <span class="skill-tag">AI / Agentic Frameworks</span>
+          <span class="skill-tag">DevOps</span>
+          <span class="skill-tag">GxP / Validated Systems</span>
+          <span class="skill-tag">SAFe Agile</span>
+          <span class="skill-tag">RPA</span>
+          <span class="skill-tag">AWS Bedrock</span>
+          <span class="skill-tag">COE Leadership</span>
+          <span class="skill-tag">Digital Transformation</span>
+          <span class="skill-tag">LCAP</span>
+          <span class="skill-tag">Spring Boot</span>
+          <span class="skill-tag">Kafka / CDC</span>
+          <span class="skill-tag">AI / ML</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="section-inner">
+    <p class="section-label reveal">Career</p>
+    <h2 class="section-title reveal">23 years.<br>Eight organisations.</h2>
+    <div class="rule reveal"></div>
+    <div class="timeline">
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">2016 – Present</div>
+        <div class="tl-company">Flex Ltd.</div>
+        <div class="tl-role">Senior Manager – IT (Director / Assistant Director Equivalent) · Chennai</div>
+        <div class="tl-desc">Head of IT Innovation. Built and scaled five COEs (RPA, Spring Boot, LCAP, AI/ML, AR/VR). Deployed AI Agentic Framework on AWS Bedrock. Led enterprise architecture, cloud migrations, and Quality Management Platform delivery for Medical and Non-Medical domains. Spearheaded Future Factory initiative. Recipient of the Manufacturing Leadership Award.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">AI / Bedrock</span>
+          <span class="tl-tag">Enterprise Architecture</span>
+          <span class="tl-tag">COE Leadership</span>
+          <span class="tl-tag">GxP / Compliance Quest</span>
+          <span class="tl-tag">RPA</span>
+          <span class="tl-tag">DevOps</span>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">Feb 2014 – Nov 2015</div>
+        <div class="tl-company">Tech Mahindra</div>
+        <div class="tl-role">Two Concurrent Senior Leadership Roles · Chennai / Vienna</div>
+        <div class="tl-desc"><strong>Sr. Delivery Manager — Global Blue (Vienna):</strong> Set up new ODC including infrastructure, recruitment, and visa management. Led 100+ onsite and offshore resources across Chennai and Vienna for Europe's largest tax-refund operator. <br><br><strong>Sr. Delivery Manager — Philips Integration Delivery Center:</strong> Multi-vendor coordination (Accenture, Wipro, T-Systems, Tech Mahindra) for Integration, Performance, and Security Testing under SAFe ART trains. Upheld strict Philips Go/No-Go release governance across every release cycle.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">SAFe Agile</span>
+          <span class="tl-tag">Multi-vendor Delivery</span>
+          <span class="tl-tag">100+ Resources</span>
+          <span class="tl-tag">ODC Setup</span>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">May 2011 – Feb 2014</div>
+        <div class="tl-company">Thomson Reuters</div>
+        <div class="tl-role">Head of BPM Centre of Excellence · Chennai</div>
+        <div class="tl-desc">Joined from Oracle to lead the BPM CoE for Eikon, Thomson Reuters' flagship financial data product. Connected 16 content sets in an automated workflow feeding BAM (Business Activity Monitoring) reports. Developed reusable SOA components adopted org-wide. Ran all BPM projects end-to-end under Agile. Managed tech programs, vendor relationships, recruitment, and governance.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">BPM CoE</span>
+          <span class="tl-tag">SOA</span>
+          <span class="tl-tag">Eikon</span>
+          <span class="tl-tag">Agile</span>
+          <span class="tl-tag">Stakeholder Management</span>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">Feb 2010 – Apr 2011</div>
+        <div class="tl-company">Oracle Financial Services Software</div>
+        <div class="tl-role">Oracle BPM / SOA Architect · Chennai / Cape Town</div>
+        <div class="tl-desc">Travelled to Cape Town to set up Oracle BPM / SOA for Old Mutual Bank — integrating Mainframes and Object Star systems with T-Systems for infrastructure. Managed E2E SDLC from feasibility through deployment. Clients: Standard Bank and Rand Merchant Bank.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">Oracle BPM / SOA</span>
+          <span class="tl-tag">Banking Integration</span>
+          <span class="tl-tag">Cape Town</span>
+          <span class="tl-tag">J2EE Architecture</span>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">Aug 2007 – Feb 2010</div>
+        <div class="tl-company">Tata Consultancy Services (TCS)</div>
+        <div class="tl-role">Project Lead · Chennai</div>
+        <div class="tl-desc">Led a team of 10 across J2EE architecture, design, and coding for JP Morgan Chase, Phoenix Life Insurance, and Standard Bank South Africa. Managed SOW / SLA, client coordination, resource allocation, IQA, and full SDLC delivery.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">JP Morgan Chase</span>
+          <span class="tl-tag">JP Morgan Chase</span>
+          <span class="tl-tag">Standard Bank SA</span>
+          <span class="tl-tag">J2EE</span>
+          <span class="tl-tag">SDLC</span>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">Jun 2004 – Aug 2007</div>
+        <div class="tl-company">Cepha Imaging</div>
+        <div class="tl-role">Department Lead – Software · Pondicherry</div>
+        <div class="tl-desc">SPOC for 11 departments. Built Word-to-XML product and XML-first workflow mandated by Elsevier; passed Supplier Quality Audit. Delivered the Oxford University Press Journal Management System. ISO 9001 IQA. Full E2E SDLC ownership with a team of 8.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">Elsevier</span>
+          <span class="tl-tag">Oxford University Press</span>
+          <span class="tl-tag">XML Workflow</span>
+          <span class="tl-tag">ISO 9001</span>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-period">2001 – 2004</div>
+        <div class="tl-company">PowerTek Systems</div>
+        <div class="tl-role">Software Engineer · Early Career</div>
+        <div class="tl-desc">Built projects for ONGC. E2E SDLC, client coordination, documentation, and ISO IQA. The foundation of a 23-year career.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">ONGC</span>
+          <span class="tl-tag">SDLC</span>
+          <span class="tl-tag">ISO IQA</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COE HIGHLIGHTS -->
+<section id="coe">
+  <div class="section-inner">
+    <p class="section-label reveal">Impact</p>
+    <h2 class="section-title reveal">Centres of excellence<br>built from scratch.</h2>
+    <div class="rule reveal"></div>
+    <div class="coe-grid reveal">
+
+      <div class="coe-card">
+        <div class="coe-num">01</div>
+        <div class="coe-name">RPA Centre of Excellence</div>
+        <div class="coe-desc">Built from incubation through global enterprise rollout. The COE became a self-sustaining automation capability across the organisation.</div>
+        <div class="coe-metrics">
+          <div class="coe-metric">50+ virtual workforce deployed</div>
+          <div class="coe-metric">100+ citizen developers trained</div>
+          <div class="coe-metric">Global implementation across Flex verticals</div>
+        </div>
+      </div>
+
+      <div class="coe-card">
+        <div class="coe-num">02</div>
+        <div class="coe-name">Spring Boot COE</div>
+        <div class="coe-desc">Accelerated enterprise migration from legacy BPM licensing to streamlined microservices architecture, delivering measurable cost reduction.</div>
+        <div class="coe-metrics">
+          <div class="coe-metric">Eliminated BPM licensing costs</div>
+          <div class="coe-metric">Microservices architecture standardised</div>
+          <div class="coe-metric">Faster delivery cycles org-wide</div>
+        </div>
+      </div>
+
+      <div class="coe-card">
+        <div class="coe-num">03</div>
+        <div class="coe-name">LCAP COE</div>
+        <div class="coe-desc">Led global cross-functional teams to accelerate delivery cycles with real-time dashboards enabling business decision-making across verticals.</div>
+        <div class="coe-metrics">
+          <div class="coe-metric">Low-code platform adoption standardised</div>
+          <div class="coe-metric">Real-time business dashboards launched</div>
+          <div class="coe-metric">Delivery cycle acceleration across teams</div>
+        </div>
+      </div>
+
+      <div class="coe-card">
+        <div class="coe-num">04</div>
+        <div class="coe-name">AI / ML COE</div>
+        <div class="coe-desc">Pioneered AI Agentic Framework on AWS Bedrock. Autonomous AI agents deployed across business verticals for workflow transformation.</div>
+        <div class="coe-metrics">
+          <div class="coe-metric">AWS Bedrock, Lambda, ECS, Glue, Athena</div>
+          <div class="coe-metric">PCB diagnostics & defect detection</div>
+          <div class="coe-metric">Cross-vertical workflow automation</div>
+        </div>
+      </div>
+
+      <div class="coe-card">
+        <div class="coe-num">05</div>
+        <div class="coe-name">Quality Management Platform</div>
+        <div class="coe-desc">Built end-to-end QMS on Zoho Creator for Medical and Non-Medical domains, then led full migration to Compliance Quest — a GxP-validated COTS solution.</div>
+        <div class="coe-metrics">
+          <div class="coe-metric">Internal QMS, CAPA, APQP, NCMR, RMA</div>
+          <div class="coe-metric">Document Management & SIQP covered</div>
+          <div class="coe-metric">GxP-aligned validated state delivered</div>
+        </div>
+      </div>
+
+      <div class="coe-card">
+        <div class="coe-num">06</div>
+        <div class="coe-name">AR/VR & IIoT COE</div>
+        <div class="coe-desc">Pioneered innovations in interactive training, asset management, and industrial IoT — including PCB diagnostics, social distancing solutions, and immersive training platforms.</div>
+        <div class="coe-metrics">
+          <div class="coe-metric">AR-based interactive training deployed</div>
+          <div class="coe-metric">IIoT asset management platform</div>
+          <div class="coe-metric">Manufacturing Leadership Award recipient</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-inner">
+    <p class="section-label reveal">Gallery</p>
+    <h2 class="section-title reveal">Moments that matter.</h2>
+    <div class="rule reveal"></div>
+    <p class="gallery-intro reveal">Presenting to the CEO. Winning at hackathons. Speaking to industry leaders. Click any frame to upload your photo — images are stored locally in your browser.</p>
+    <div class="gallery-grid reveal" id="galleryGrid">
+
+      <div class="gallery-item" id="gp0" onclick="triggerGalleryUpload(0)" title="Upload photo">
+        <input type="file" id="gf0" accept="image/*" onchange="loadGalleryPhoto(0)">
+        <div class="gallery-placeholder"><span class="plus">+</span>Presenting to CEO / CIO</div>
+        <div class="gallery-caption">Presenting to CEO / CIO</div>
+      </div>
+
+      <div class="gallery-item" id="gp1" onclick="triggerGalleryUpload(1)" title="Upload photo">
+        <input type="file" id="gf1" accept="image/*" onchange="loadGalleryPhoto(1)">
+        <div class="gallery-placeholder"><span class="plus">+</span>Hackathon award</div>
+        <div class="gallery-caption">Hackathon award</div>
+      </div>
+
+      <div class="gallery-item" id="gp2" onclick="triggerGalleryUpload(2)" title="Upload photo">
+        <input type="file" id="gf2" accept="image/*" onchange="loadGalleryPhoto(2)">
+        <div class="gallery-placeholder"><span class="plus">+</span>Conference presentation</div>
+        <div class="gallery-caption">Conference presentation</div>
+      </div>
+
+      <div class="gallery-item" id="gp3" onclick="triggerGalleryUpload(3)" title="Upload photo">
+        <input type="file" id="gf3" accept="image/*" onchange="loadGalleryPhoto(3)">
+        <div class="gallery-placeholder"><span class="plus">+</span>Team with leadership</div>
+        <div class="gallery-caption">Team with leadership</div>
+      </div>
+
+      <div class="gallery-item" id="gp4" onclick="triggerGalleryUpload(4)" title="Upload photo">
+        <input type="file" id="gf4" accept="image/*" onchange="loadGalleryPhoto(4)">
+        <div class="gallery-placeholder"><span class="plus">+</span>COE launch / award</div>
+        <div class="gallery-caption">COE launch / award</div>
+      </div>
+
+      <div class="gallery-item" id="gp5" onclick="triggerGalleryUpload(5)" title="Upload photo">
+        <input type="file" id="gf5" accept="image/*" onchange="loadGalleryPhoto(5)">
+        <div class="gallery-placeholder"><span class="plus">+</span>Manufacturing Leadership Award</div>
+        <div class="gallery-caption">Manufacturing Leadership Award</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section id="certs">
+  <div class="section-inner">
+    <p class="section-label reveal">Credentials</p>
+    <h2 class="section-title reveal">Certified.<br>Continuously learning.</h2>
+    <div class="rule reveal"></div>
+    <div class="certs-grid reveal">
+
+      <div class="cert-card">
+        <div class="cert-icon">TOG<br>AF</div>
+        <div class="cert-body">
+          <div class="cert-name">TOGAF Certified</div>
+          <div class="cert-issuer">The Open Group</div>
+          <div class="cert-id">ID: 139471</div>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">AWS<br>SAA</div>
+        <div class="cert-body">
+          <div class="cert-name">AWS Solutions Architect — Associate</div>
+          <div class="cert-issuer">Amazon Web Services · 2026</div>
+          <div class="cert-id">50% discount eligible for next AWS cert</div>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">AI<br>ML</div>
+        <div class="cert-body">
+          <div class="cert-name">Post-Graduate Certificate in AI / ML</div>
+          <div class="cert-issuer">NIT Warangal</div>
+          <div class="cert-id">National Institute of Technology</div>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">MCA</div>
+        <div class="cert-body">
+          <div class="cert-name">Master of Computer Applications (MCA)</div>
+          <div class="cert-issuer">SASTRA University</div>
+          <div class="cert-id">B.Sc. — Bharathidasan University</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div>
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Let's build<br>something great.</h2>
+        <p class="contact-text">I'm actively exploring senior technology leadership opportunities at GCCs, product companies, and large enterprises in Chennai. Immediate joiner. Open to hybrid and remote-flexible arrangements.</p>
+        <div class="contact-items">
+          <a href="mailto:vijayprabakar@gmail.com" class="contact-item">
+            <div class="contact-item-icon">✉</div>
+            vijayprabakar@gmail.com
+          </a>
+          <a href="tel:+919845870464" class="contact-item">
+            <div class="contact-item-icon">✆</div>
+            +91 98458 70464
+          </a>
+          <a href="https://linkedin.com/in/vijayprabakar" target="_blank" class="contact-item">
+            <div class="contact-item-icon">in</div>
+            linkedin.com/in/vijayprabakar
+          </a>
+          <div class="contact-item">
+            <div class="contact-item-icon">⊙</div>
+            Chennai, Tamil Nadu, India
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <h3>"An architect who delivers. A leader who builds teams. A technologist who keeps learning."</h3>
+        <p>23 years across manufacturing, financial services, media, and life sciences. TOGAF-certified enterprise architect. AWS-certified cloud practitioner. Five COEs built. One consistent track record of delivery.</p>
+        <p>If you're looking for a technology leader who can own enterprise architecture, build COEs, and drive AI transformation — let's talk.</p>
+        <a href="mailto:vijayprabakar@gmail.com" class="btn-white">Send an email</a>
+        <a href="https://linkedin.com/in/vijayprabakar" target="_blank" class="btn-outline-white">LinkedIn profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Vijay Prabakar T · Chennai, India · Built with care
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button id="lightbox-close" onclick="document.getElementById('lightbox').classList.remove('open')" aria-label="Close">×</button>
+  <img id="lightbox-img" src="" alt="Gallery photo">
+</div>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Staggered reveals in sections
+  document.querySelectorAll('.coe-card, .tl-item, .cert-card').forEach((el, i) => {
+    el.style.transitionDelay = (i % 3) * 80 + 'ms';
+  });
+
+  // Hero photo upload
+  function loadPhoto(input, frameId) {
+    const file = input.files[0];
+    if (!file) return;
+    const frame = document.getElementById(frameId);
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      frame.innerHTML = '<img src="' + e.target.result + '" alt="Profile photo">';
+    };
+    reader.readAsDataURL(file);
+  }
+
+  // Gallery photo upload
+  function triggerGalleryUpload(idx) {
+    document.getElementById('gf' + idx).click();
+  }
+
+  function loadGalleryPhoto(idx) {
+    const file = document.getElementById('gf' + idx).files[0];
+    if (!file) return;
+    const frame = document.getElementById('gp' + idx);
+    const caption = frame.querySelector('.gallery-caption');
+    const captionText = caption ? caption.textContent : '';
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const src = e.target.result;
+      frame.innerHTML = '<img src="' + src + '" alt="' + captionText + '">'
+        + '<div class="gallery-caption">' + captionText + '</div>';
+      frame.onclick = () => openLightbox(src);
+    };
+    reader.readAsDataURL(file);
+  }
+
+  // Lightbox
+  function openLightbox(src) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('open');
+  }
+  document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this) this.classList.remove('open');
+  });
+
+  // Smooth active nav highlight on scroll
+  const sections = document.querySelectorAll('section[id], div[id="hero"]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? '#0f0f0f' : '';
+    });
+  }, { passive: true });
+</script>
+</body>
+</html>
